@@ -19,3 +19,6 @@ function fish_prompt
 	echo -n '| '
 	set_color normal
 end
+
+fish_add_path -g ~/.cargo/bin
+

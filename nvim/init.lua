@@ -35,8 +35,20 @@ require("lazy").setup({
       -- Load the colorscheme here
       vim.cmd.colorscheme("vscode")
       end,
-    }	
+    },
+    {
+    "mason-org/mason-lspconfig.nvim",
+    opts = {
+      -- List the language servers you want automatically installed
+      ensure_installed = { "lua_ls", "pyright", "rust_analyzer" },
+    },
+    dependencies = {
+      { "mason-org/mason.nvim", opts = {} },
+      "neovim/nvim-lspconfig",
+    },
+   },
   },
   -- automatically check for plugin updates
   checker = { enabled = true },
 })
+
